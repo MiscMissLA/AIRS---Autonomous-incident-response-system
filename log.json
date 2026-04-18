@@ -1,0 +1,86 @@
+[
+  {
+    "timestamp": "Apr 18 14:04:01",
+    "host": "MiscMissLA",
+    "process": "syslogd",
+    "pid": 608,
+    "event_type": "system_stat",
+    "message": "ASL Sender Statistics"
+  },
+  {
+    "timestamp": "Apr 18 14:26:24",
+    "host": "MiscMissLA",
+    "process": "syslogd",
+    "pid": 608,
+    "event_type": "system_stat",
+    "message": "ASL Sender Statistics"
+  },
+  {
+    "timestamp": "Apr 18 14:43:05",
+    "host": "MiscMissLA",
+    "process": "syslogd",
+    "pid": 608,
+    "event_type": "system_stat",
+    "message": "ASL Sender Statistics"
+  },
+  {
+    "timestamp": "Apr 18 14:53:37",
+    "host": "MiscMissLA",
+    "process": "syslogd",
+    "pid": 608,
+    "event_type": "system_stat",
+    "message": "ASL Sender Statistics"
+  },
+  {
+    "timestamp": "Apr 18 15:06:19",
+    "host": "MiscMissLA",
+    "process": "syslogd",
+    "pid": 608,
+    "event_type": "system_stat",
+    "message": "ASL Sender Statistics"
+  },
+  {
+    "timestamp": "Apr 18 15:08:20",
+    "host": "MiscMissLA",
+    "process": "login",
+    "pid": 33882,
+    "event_type": "user_login",
+    "status": "USER_PROCESS",
+    "tty": "ttys000"
+  },
+  {
+    "timestamp": "Apr 18 15:13:07",
+    "host": "MiscMissLA",
+    "process": "login",
+    "pid": 33882,
+    "event_type": "user_logout",
+    "status": "DEAD_PROCESS",
+    "tty": "ttys000"
+  },
+  {
+    "timestamp": "Apr 18 15:13:08",
+    "host": "MiscMissLA",
+    "process": "login",
+    "pid": 34249,
+    "event_type": "user_login",
+    "status": "USER_PROCESS",
+    "tty": "ttys000"
+  },
+  {
+    "timestamp": "Apr 18 15:17:18",
+    "host": "MiscMissLA",
+    "process": "syslogd",
+    "pid": 608,
+    "event_type": "system_stat",
+    "message": "ASL Sender Statistics"
+  },
+  {
+    "timestamp": "Apr 18 15:19:16",
+    "host": "MiscMissLA",
+    "process": "login",
+    "pid": 35855,
+    "event_type": "user_login",
+    "status": "USER_PROCESS",
+    "tty": "ttys001"
+  }
+]
